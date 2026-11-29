@@ -4,7 +4,7 @@ Footage and images: Wikimedia Commons (licences below). CC BY / CC BY-SA / GFDL 
 Motion graphics, maps (GLOBE land-mask data), sound effects and music bed: created for this video.
 
 - "Along shore from Dover to Shakespeare Cliff, 1990 - geograph.org.uk - 4127766.jpg" by Ben Brooksbank — CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File%3AAlong_shore_from_Dover_to_Shakespeare_Cliff%2C_1990_-_geograph.org.uk_-_4127766.jpg
-- "Beaumont-tunnelbohrmaschine.png" by Unknown authorUnknown author — Public domain — https://commons.wikimedia.org/wiki/File%3ABeaumont-tunnelbohrmaschine.png
+- "Beaumont-tunnelbohrmaschine.png" by unknown author — Public domain — https://commons.wikimedia.org/wiki/File%3ABeaumont-tunnelbohrmaschine.png
 - "Cap Blanc-Nez vu du Mont d´Hubert.jpg" by Jörg Braukmann — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File%3ACap_Blanc-Nez_vu_du_Mont_d%C2%B4Hubert.jpg
 - "Chanel tunnel breakfast reception, 1882.jpg" by Unknown — Public domain — https://commons.wikimedia.org/wiki/File%3AChanel_tunnel_breakfast_reception%2C_1882.jpg
 - "Dover White Cliffs 4.jpg" by kallerna — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File%3ADover_White_Cliffs_4.jpg
@@ -24,11 +24,18 @@ Motion graphics, maps (GLOBE land-mask data), sound effects and music bed: creat
 - "Channel Tunnel workers memorial - geograph.org.uk - 4300963.jpg" by Nathan A RF — CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File%3AChannel_Tunnel_workers_memorial_-_geograph.org.uk_-_4300963.jpg
 - "President François Mitterrand in 1983.jpg" by Comet Photo AG (Zürich) — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File%3APresident_Fran%C3%A7ois_Mitterrand_in_1983.jpg
 - "Strait of Dover MODIS.jpg" by NASA — Public domain — https://commons.wikimedia.org/wiki/File%3AStrait_of_Dover_MODIS.jpg
+- "The English Channel (MODIS 2019-02-19).jpg" by MODIS Land Rapid Response Team, NASA GSFC — Public domain — https://commons.wikimedia.org/wiki/File%3AThe_English_Channel_%28MODIS_2019-02-19%29.jpg
 - "Bonaparte premier Consul Gérard Chantilly.jpg" by François Gérard — Public domain — https://commons.wikimedia.org/wiki/File%3ABonaparte_premier_Consul_G%C3%A9rard_Chantilly.jpg
 - "Eurotunnel Class 9705 - Sortie Tunnel sous la Manche à Coquelles.jpg" by Florian Fèvre — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File%3AEurotunnel_Class_9705_-_Sortie_Tunnel_sous_la_Manche_%C3%A0_Coquelles.jpg
+- "Samphire Hoe - 2014 - geograph.org.uk - 4216694.jpg" by Helmut Zozmann — CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File%3ASamphire_Hoe_-_2014_-_geograph.org.uk_-_4216694.jpg
+- "Samphire Hoe country park 01.jpg" by Immanuel Giel — CC0 — https://commons.wikimedia.org/wiki/File%3ASamphire_Hoe_country_park_01.jpg
 - "Channel Tunnel service road midpoint.jpg" by This file comes from Jaguar Cars Middle East and North Africa official Flickr. This tag does not indicate the copyright  — CC BY 2.0 — https://commons.wikimedia.org/wiki/File%3AChannel_Tunnel_service_road_midpoint.jpg
 - "Shakespeare Cliff, Dover, 1849 RMG BHC1212.tiff" by Clarkson Frederick Stanfield — Public domain — https://commons.wikimedia.org/wiki/File%3AShakespeare_Cliff%2C_Dover%2C_1849_RMG_BHC1212.tiff
 - "Dover, Shakespeare Cliff - geograph.org.uk - 2598409.jpg" by Raimund Zozmann — CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File%3ADover%2C_Shakespeare_Cliff_-_geograph.org.uk_-_2598409.jpg
+- "Tunnel sous la Manche - Navette Le Shuttle (A).ogv" by Jérémy-Günther-Heinz Jähnick — GFDL 1.2 — https://commons.wikimedia.org/wiki/File%3ATunnel_sous_la_Manche_-_Navette_Le_Shuttle_%28A%29.ogv
+- "Tunnel sous la Manche - Navette Le Shuttle (B).ogv" by Jérémy-Günther-Heinz Jähnick — GFDL 1.2 — https://commons.wikimedia.org/wiki/File%3ATunnel_sous_la_Manche_-_Navette_Le_Shuttle_%28B%29.ogv
+- "Tunnel sous la Manche - Navette Le Shuttle (C).ogv" by Jérémy-Günther-Heinz Jähnick — GFDL 1.2 — https://commons.wikimedia.org/wiki/File%3ATunnel_sous_la_Manche_-_Navette_Le_Shuttle_%28C%29.ogv
+- "Tunnel sous la Manche - Navette Le Shuttle (D).ogv" by Jérémy-Günther-Heinz Jähnick — GFDL 1.2 — https://commons.wikimedia.org/wiki/File%3ATunnel_sous_la_Manche_-_Navette_Le_Shuttle_%28D%29.ogv
 - "Tunnel sous la Manche - Navette Le Shuttle (E).ogv" by Jérémy-Günther-Heinz Jähnick — GFDL 1.2 — https://commons.wikimedia.org/wiki/File%3ATunnel_sous_la_Manche_-_Navette_Le_Shuttle_%28E%29.ogv
 - "Eurotunnel Shuttle.jpg" by iPierre — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File%3AEurotunnel_Shuttle.jpg
 - "Site of the Channel Tunnel Construction in May 1991.jpg" by The Basingstoker — CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File%3ASite_of_the_Channel_Tunnel_Construction_in_May_1991.jpg

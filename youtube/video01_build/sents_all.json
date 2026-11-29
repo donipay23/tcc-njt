@@ -1,0 +1,1358 @@
+[
+{
+"text": "December 1st, 1990.",
+"chap": 0,
+"start": 0.06,
+"end": 2.2
+},
+{
+"text": "Forty meters beneath the floor of the sea, a man stands in near-total darkness, staring at a wall of chalk.",
+"chap": 0,
+"start": 2.86,
+"end": 10.07
+},
+{
+"text": "Above him, millions of tons of cold ocean water.",
+"chap": 0,
+"start": 10.72,
+"end": 14.42
+},
+{
+"text": "Ships passing overhead.",
+"chap": 0,
+"start": 14.94,
+"end": 16.46
+},
+{
+"text": "Storms rolling across one of the busiest shipping lanes on Earth.",
+"chap": 0,
+"start": 16.86,
+"end": 20.92
+},
+{
+"text": "Behind him, more than twenty kilometers of tunnel, carved all the way from the coast of England.",
+"chap": 0,
+"start": 21.47,
+"end": 26.96
+},
+{
+"text": "And on the other side of that wall...",
+"chap": 0,
+"start": 27.53,
+"end": 29.08
+},
+{
+"text": "is France.",
+"chap": 0,
+"start": 29.91,
+"end": 30.72
+},
+{
+"text": "For almost two hundred years, people had dreamed of this exact moment.",
+"chap": 0,
+"start": 31.56,
+"end": 36.31
+},
+{
+"text": "Emperors had planned it.",
+"chap": 0,
+"start": 36.89,
+"end": 38.4
+},
+{
+"text": "Generals had feared it.",
+"chap": 0,
+"start": 38.58,
+"end": 40.06
+},
+{
+"text": "Governments had started it, and abandoned it, again and again.",
+"chap": 0,
+"start": 40.34,
+"end": 44.53
+},
+{
+"text": "Two teams had been digging toward each other for years.",
+"chap": 0,
+"start": 45.14,
+"end": 48.14
+},
+{
+"text": "Blind.",
+"chap": 0,
+"start": 48.52,
+"end": 49.14
+},
+{
+"text": "From opposite sides of the sea.",
+"chap": 0,
+"start": 49.51,
+"end": 51.3
+},
+{
+"text": "Guided only by lasers, satellites, and mathematics.",
+"chap": 0,
+"start": 51.7,
+"end": 55.34
+},
+{
+"text": "If their calculations were off by just a few meters, the two tunnels would slide past each other in the dark and never meet.",
+"chap": 0,
+"start": 55.93,
+"end": 62.95
+},
+{
+"text": "Billions of dollars, and thousands of careers, would vanish into the seabed.",
+"chap": 0,
+"start": 63.48,
+"end": 68.13
+},
+{
+"text": "Then a drill punched through the chalk.",
+"chap": 0,
+"start": 68.75,
+"end": 71.12
+},
+{
+"text": "And light came through from the other side.",
+"chap": 0,
+"start": 71.56,
+"end": 73.77
+},
+{
+"text": "Today, a train can carry you from London to Paris in a little over two hours.",
+"chap": 0,
+"start": 74.42,
+"end": 79.16
+},
+{
+"text": "Most passengers never realize that for around twenty minutes, an entire sea is sitting right above their heads.",
+"chap": 0,
+"start": 79.73,
+"end": 86.22
+},
+{
+"text": "This is the story of the Channel Tunnel.",
+"chap": 0,
+"start": 86.82,
+"end": 89.24
+},
+{
+"text": "The project that nobody believed could be built...",
+"chap": 0,
+"start": 89.65,
+"end": 92.21
+},
+{
+"text": "until it was.",
+"chap": 0,
+"start": 92.78,
+"end": 93.86
+},
+{
+"text": "To understand why this tunnel matters, you first have to understand the water it goes under.",
+"chap": 1,
+"start": 94.83,
+"end": 100.02
+},
+{
+"text": "The English Channel is only about thirty-three kilometers wide at its narrowest point, between Dover and Calais.",
+"chap": 1,
+"start": 100.48,
+"end": 106.54
+},
+{
+"text": "On a clear day, you can stand on the white cliffs of England and see France on the horizon.",
+"chap": 1,
+"start": 107.01,
+"end": 112.04
+},
+{
+"text": "So close.",
+"chap": 1,
+"start": 112.49,
+"end": 113.56
+},
+{
+"text": "And yet, for most of human history, impossibly far.",
+"chap": 1,
+"start": 114.05,
+"end": 117.65
+},
+{
+"text": "The Channel is cold, unpredictable, and violent.",
+"chap": 1,
+"start": 118.22,
+"end": 121.53
+},
+{
+"text": "Its currents are strong, its fog is thick, and its storms have sunk ships for centuries.",
+"chap": 1,
+"start": 121.97,
+"end": 127.75
+},
+{
+"text": "Hundreds of vessels pass through it every single day, which makes a bridge almost unthinkable.",
+"chap": 1,
+"start": 128.25,
+"end": 133.69
+},
+{
+"text": "Any bridge would need towers standing right in the middle of a shipping highway, exposed to fierce winds and the constant risk of collisions.",
+"chap": 1,
+"start": 134.21,
+"end": 141.68
+},
+{
+"text": "If you wanted to connect Britain to mainland Europe by land, there was really only one direction left to go.",
+"chap": 1,
+"start": 142.23,
+"end": 148.03
+},
+{
+"text": "Down.",
+"chap": 1,
+"start": 148.75,
+"end": 149.24
+},
+{
+"text": "The first serious plan appeared in 1802.",
+"chap": 2,
+"start": 150.11,
+"end": 153.14
+},
+{
+"text": "A French mining engineer named Albert Mathieu-Favier proposed a tunnel for horse-drawn carriages, lit by oil lamps, with chimneys poking up above the waves for fresh air.",
+"chap": 2,
+"start": 153.52,
+"end": 163.74
+},
+{
+"text": "Halfway across, he imagined an artificial island where travelers could stop and change horses.",
+"chap": 2,
+"start": 164.08,
+"end": 169.73
+},
+{
+"text": "It sounds like a fantasy.",
+"chap": 2,
+"start": 170.08,
+"end": 171.64
+},
+{
+"text": "But it caught the attention of Napoleon Bonaparte himself.",
+"chap": 2,
+"start": 172.15,
+"end": 175.25
+},
+{
+"text": "For a brief moment, it looked like Britain and France might actually work together on it.",
+"chap": 2,
+"start": 175.79,
+"end": 180.54
+},
+{
+"text": "Then the two countries went back to war.",
+"chap": 2,
+"start": 181.05,
+"end": 183.24
+},
+{
+"text": "And the dream was buried.",
+"chap": 2,
+"start": 183.61,
+"end": 184.98
+},
+{
+"text": "Then, in the 1880s, something remarkable happened.",
+"chap": 2,
+"start": 185.58,
+"end": 189.02
+},
+{
+"text": "Engineers actually started digging.",
+"chap": 2,
+"start": 189.52,
+"end": 191.71
+},
+{
+"text": "Using a new compressed-air boring machine, workers on the British side drilled close to two kilometers under the sea.",
+"chap": 2,
+"start": 192.26,
+"end": 198.87
+},
+{
+"text": "The French side began digging too.",
+"chap": 2,
+"start": 199.34,
+"end": 201.11
+},
+{
+"text": "For the first time in history, a Channel Tunnel was no longer just an idea.",
+"chap": 2,
+"start": 201.52,
+"end": 206.18
+},
+{
+"text": "It was real.",
+"chap": 2,
+"start": 206.6,
+"end": 207.48
+},
+{
+"text": "And then it was stopped.",
+"chap": 2,
+"start": 208.13,
+"end": 209.76
+},
+{
+"text": "Not by geology.",
+"chap": 2,
+"start": 210.15,
+"end": 211.21
+},
+{
+"text": "Not by money.",
+"chap": 2,
+"start": 211.52,
+"end": 212.39
+},
+{
+"text": "But by fear.",
+"chap": 2,
+"start": 212.72,
+"end": 213.6
+},
+{
+"text": "British military leaders warned that a tunnel would be the perfect invasion route.",
+"chap": 2,
+"start": 214.17,
+"end": 218.28
+},
+{
+"text": "An enemy army, they argued, could seize the tunnel entrance and pour into England overnight.",
+"chap": 2,
+"start": 218.69,
+"end": 223.72
+},
+{
+"text": "For an island nation that had relied on the sea as its natural wall for centuries, that idea was terrifying.",
+"chap": 2,
+"start": 224.31,
+"end": 230.52
+},
+{
+"text": "The government gave in.",
+"chap": 2,
+"start": 231.0,
+"end": 232.16
+},
+{
+"text": "The machines were switched off.",
+"chap": 2,
+"start": 232.53,
+"end": 234.07
+},
+{
+"text": "The tunnel was sealed.",
+"chap": 2,
+"start": 234.37,
+"end": 235.74
+},
+{
+"text": "And for almost a hundred years, it stayed that way.",
+"chap": 2,
+"start": 236.12,
+"end": 239.04
+},
+{
+"text": "In the 1970s, Britain and France tried again.",
+"chap": 2,
+"start": 239.66,
+"end": 242.56
+},
+{
+"text": "Construction actually started.",
+"chap": 2,
+"start": 242.98,
+"end": 244.62
+},
+{
+"text": "And once again, in 1975, it was cancelled, this time because of rising costs and economic crisis.",
+"chap": 2,
+"start": 245.0,
+"end": 251.81
+},
+{
+"text": "Another tunnel entrance was sealed and left in the dark.",
+"chap": 2,
+"start": 252.2,
+"end": 255.27
+},
+{
+"text": "By the 1980s, the Channel Tunnel had become something of a running joke.",
+"chap": 2,
+"start": 255.78,
+"end": 259.71
+},
+{
+"text": "The project that was always about to begin...",
+"chap": 2,
+"start": 260.17,
+"end": 262.54
+},
+{
+"text": "and never did.",
+"chap": 2,
+"start": 262.96,
+"end": 263.9
+},
+{
+"text": "But that was about to change.",
+"chap": 2,
+"start": 264.38,
+"end": 266.36
+},
+{
+"text": "In 1986, British Prime Minister Margaret Thatcher and French President Fran\u00e7ois Mitterrand signed the Treaty of Canterbury.",
+"chap": 3,
+"start": 266.94,
+"end": 274.22
+},
+{
+"text": "This time, both governments were serious.",
+"chap": 3,
+"start": 274.64,
+"end": 276.98
+},
+{
+"text": "But there was one huge condition.",
+"chap": 3,
+"start": 277.35,
+"end": 279.3
+},
+{
+"text": "The British government would not pay for it.",
+"chap": 3,
+"start": 279.76,
+"end": 282.14
+},
+{
+"text": "Not a single penny of public money.",
+"chap": 3,
+"start": 282.46,
+"end": 284.55
+},
+{
+"text": "The entire project would have to be financed privately, by banks and investors who would get their money back from ticket sales, decades into the future.",
+"chap": 3,
+"start": 284.95,
+"end": 293.05
+},
+{
+"text": "It was one of the largest privately funded infrastructure projects the world had ever seen.",
+"chap": 3,
+"start": 293.48,
+"end": 298.39
+},
+{
+"text": "And it meant that every delay, every mistake, every flooded meter of tunnel would cost real investors real money.",
+"chap": 3,
+"start": 298.73,
+"end": 305.86
+},
+{
+"text": "A company called Eurotunnel was created to own and operate the tunnel.",
+"chap": 3,
+"start": 306.38,
+"end": 310.21
+},
+{
+"text": "A group of ten British and French construction firms, known as TransManche Link, would build it.",
+"chap": 3,
+"start": 310.62,
+"end": 315.78
+},
+{
+"text": "Now they just had to answer one question.",
+"chap": 3,
+"start": 316.21,
+"end": 318.78
+},
+{
+"text": "How do you dig fifty kilometers through the earth...",
+"chap": 3,
+"start": 319.03,
+"end": 321.82
+},
+{
+"text": "with the sea pressing down on top of you?",
+"chap": 3,
+"start": 322.05,
+"end": 324.2
+},
+{
+"text": "The answer was hidden in the rock itself.",
+"chap": 4,
+"start": 324.73,
+"end": 327.22
+},
+{
+"text": "Long before the first machine arrived, geologists spent years drilling boreholes into the seabed, mapping what lay beneath the Channel.",
+"chap": 4,
+"start": 327.83,
+"end": 335.47
+},
+{
+"text": "What they found was the secret that made the whole project possible.",
+"chap": 4,
+"start": 336.07,
+"end": 339.74
+},
+{
+"text": "A layer of rock called chalk marl.",
+"chap": 4,
+"start": 340.01,
+"end": 342.46
+},
+{
+"text": "Chalk marl is a mix of chalk and clay.",
+"chap": 4,
+"start": 342.89,
+"end": 345.48
+},
+{
+"text": "And for tunnel builders, it is almost perfect.",
+"chap": 4,
+"start": 345.69,
+"end": 348.35
+},
+{
+"text": "It's soft enough for machines to cut through quickly.",
+"chap": 4,
+"start": 348.82,
+"end": 351.27
+},
+{
+"text": "But the clay makes it tough and largely watertight, which means it keeps the sea out.",
+"chap": 4,
+"start": 351.59,
+"end": 356.83
+},
+{
+"text": "There was just one problem.",
+"chap": 4,
+"start": 357.35,
+"end": 358.73
+},
+{
+"text": "The chalk marl layer doesn't run in a straight line.",
+"chap": 4,
+"start": 359.21,
+"end": 361.94
+},
+{
+"text": "It bends, dips, and rises beneath the seabed, like a ribbon twisting through the ground.",
+"chap": 4,
+"start": 362.39,
+"end": 367.63
+},
+{
+"text": "So the tunnel couldn't be straight either.",
+"chap": 4,
+"start": 368.06,
+"end": 370.1
+},
+{
+"text": "Engineers designed the route to follow this ribbon of rock as closely as possible, curving up and down beneath the sea.",
+"chap": 4,
+"start": 370.59,
+"end": 377.38
+},
+{
+"text": "At its deepest, the tunnel would sit about seventy-five meters below sea level.",
+"chap": 4,
+"start": 377.83,
+"end": 382.06
+},
+{
+"text": "Stray outside that layer, into the fractured chalk above or below, and water could come pouring in.",
+"chap": 4,
+"start": 382.44,
+"end": 388.41
+},
+{
+"text": "And as they would soon discover, that's exactly what happened.",
+"chap": 4,
+"start": 388.87,
+"end": 392.36
+},
+{
+"text": "The design itself was bold.",
+"chap": 5,
+"start": 392.79,
+"end": 394.57
+},
+{
+"text": "Not one tunnel, but three.",
+"chap": 5,
+"start": 395.07,
+"end": 396.94
+},
+{
+"text": "Two large rail tunnels, each about seven and a half meters wide, one for trains heading to France, and one for trains heading to England.",
+"chap": 5,
+"start": 397.4,
+"end": 405.12
+},
+{
+"text": "And between them, a smaller service tunnel, used for maintenance, ventilation, and, most importantly, as an escape route in an emergency.",
+"chap": 5,
+"start": 405.48,
+"end": 413.26
+},
+{
+"text": "Every three hundred and seventy-five meters, cross-passages would connect the service tunnel to the rail tunnels.",
+"chap": 5,
+"start": 413.78,
+"end": 419.31
+},
+{
+"text": "If anything went wrong, passengers could walk to safety within minutes.",
+"chap": 5,
+"start": 419.73,
+"end": 423.68
+},
+{
+"text": "To dig all of this, the builders turned to some of the largest machines ever built for tunnelling.",
+"chap": 5,
+"start": 424.2,
+"end": 429.2
+},
+{
+"text": "Eleven tunnel boring machines.",
+"chap": 5,
+"start": 429.65,
+"end": 431.58
+},
+{
+"text": "Some longer than two football fields once all their support equipment was attached.",
+"chap": 5,
+"start": 431.9,
+"end": 436.0
+},
+{
+"text": "At the front of each machine was a giant rotating cutting head, covered in teeth and discs that ground through the rock.",
+"chap": 5,
+"start": 436.5,
+"end": 443.05
+},
+{
+"text": "Behind it, conveyor belts carried away the broken chalk.",
+"chap": 5,
+"start": 443.49,
+"end": 446.61
+},
+{
+"text": "And as the machine crawled forward, it installed the tunnel lining right behind itself, ring after ring of concrete or cast-iron segments, sealing the tunnel walls as it went.",
+"chap": 5,
+"start": 447.02,
+"end": 457.02
+},
+{
+"text": "A moving factory.",
+"chap": 5,
+"start": 457.34,
+"end": 458.71
+},
+{
+"text": "Grinding, lifting, building, and moving forward, twenty-four hours a day.",
+"chap": 5,
+"start": 459.09,
+"end": 463.72
+},
+{
+"text": "The French and British teams, however, were facing very different challenges.",
+"chap": 5,
+"start": 464.35,
+"end": 468.37
+},
+{
+"text": "On the French side, near Calais, the rock was far more broken and full of water.",
+"chap": 5,
+"start": 468.77,
+"end": 473.78
+},
+{
+"text": "So the French used special closed-face machines, sealed at the front and able to resist enormous water pressure, like a submarine pushing through the ground.",
+"chap": 5,
+"start": 474.11,
+"end": 483.27
+},
+{
+"text": "On the British side, the geology looked better.",
+"chap": 5,
+"start": 483.93,
+"end": 486.38
+},
+{
+"text": "The chalk marl appeared more stable.",
+"chap": 5,
+"start": 486.85,
+"end": 488.68
+},
+{
+"text": "So the British used open-face machines, which were faster but offered far less protection against water.",
+"chap": 5,
+"start": 489.17,
+"end": 495.26
+},
+{
+"text": "It was a calculated risk.",
+"chap": 5,
+"start": 495.8,
+"end": 497.29
+},
+{
+"text": "And it almost backfired.",
+"chap": 5,
+"start": 497.84,
+"end": 499.48
+},
+{
+"text": "Not long after the British machines began boring under the sea, the crews ran into trouble.",
+"chap": 6,
+"start": 500.09,
+"end": 505.21
+},
+{
+"text": "The chalk around them was fractured.",
+"chap": 6,
+"start": 505.73,
+"end": 507.6
+},
+{
+"text": "Seawater began seeping in through cracks in the rock.",
+"chap": 6,
+"start": 508.08,
+"end": 510.87
+},
+{
+"text": "Not a sudden flood, but a constant, relentless leak that turned the tunnel into a cold, dripping, muddy nightmare.",
+"chap": 6,
+"start": 511.36,
+"end": 518.69
+},
+{
+"text": "Progress slowed to a crawl.",
+"chap": 6,
+"start": 519.27,
+"end": 521.09
+},
+{
+"text": "Some days, the machines barely moved at all.",
+"chap": 6,
+"start": 521.58,
+"end": 524.02
+},
+{
+"text": "Engineers had to stop and inject grout, a kind of liquid cement, into the surrounding rock to seal the cracks before they could keep going.",
+"chap": 6,
+"start": 524.6,
+"end": 532.29
+},
+{
+"text": "Every meter became a fight.",
+"chap": 6,
+"start": 532.76,
+"end": 534.58
+},
+{
+"text": "And above ground, a different kind of crisis was building.",
+"chap": 6,
+"start": 535.18,
+"end": 538.23
+},
+{
+"text": "Money.",
+"chap": 6,
+"start": 539.08,
+"end": 539.08
+},
+{
+"text": "Every week of delay cost millions.",
+"chap": 6,
+"start": 539.93,
+"end": 542.43
+},
+{
+"text": "The original budget began to collapse.",
+"chap": 6,
+"start": 542.85,
+"end": 544.93
+},
+{
+"text": "Eurotunnel, the owner, and TransManche Link, the builders, began fighting openly over who should pay for the rising costs.",
+"chap": 6,
+"start": 545.58,
+"end": 552.6
+},
+{
+"text": "The disputes got so intense that, at times, the entire project seemed close to grinding to a halt.",
+"chap": 6,
+"start": 553.07,
+"end": 559.22
+},
+{
+"text": "There was a human cost too.",
+"chap": 6,
+"start": 559.6,
+"end": 561.26
+},
+{
+"text": "Tunnelling is dangerous work, and during the construction, ten workers lost their lives.",
+"chap": 6,
+"start": 561.73,
+"end": 567.01
+},
+{
+"text": "Behind every ring of concrete in that tunnel was the sweat, and sometimes the sacrifice, of thousands of people working shifts deep underground, far from daylight.",
+"chap": 6,
+"start": 567.5,
+"end": 577.71
+},
+{
+"text": "But the work did not stop.",
+"chap": 6,
+"start": 578.33,
+"end": 580.02
+},
+{
+"text": "The British crews adapted.",
+"chap": 6,
+"start": 580.47,
+"end": 581.93
+},
+{
+"text": "They improved their methods, refined the grouting, and slowly pushed through the bad ground.",
+"chap": 6,
+"start": 582.31,
+"end": 587.49
+},
+{
+"text": "Once they reached better chalk marl, the machines began to fly.",
+"chap": 6,
+"start": 587.93,
+"end": 591.61
+},
+{
+"text": "On their best days, they advanced faster than almost any tunnelling machine had before.",
+"chap": 6,
+"start": 592.01,
+"end": 596.77
+},
+{
+"text": "The race was back on.",
+"chap": 6,
+"start": 597.28,
+"end": 598.83
+},
+{
+"text": "Now came the most nerve-wracking part of the entire project.",
+"chap": 7,
+"start": 599.6,
+"end": 603.06
+},
+{
+"text": "Two tunnels, starting from two different countries, more than thirty kilometers apart, had to meet at exactly the same point, deep beneath the sea.",
+"chap": 7,
+"start": 603.51,
+"end": 612.49
+},
+{
+"text": "There was no way to see each other.",
+"chap": 7,
+"start": 612.97,
+"end": 614.74
+},
+{
+"text": "No straight line of sight.",
+"chap": 7,
+"start": 614.99,
+"end": 616.36
+},
+{
+"text": "Just rock, water, and darkness.",
+"chap": 7,
+"start": 616.75,
+"end": 619.24
+},
+{
+"text": "To keep the machines on course, surveyors used laser guidance systems inside the tunnels, constantly measuring the position of each machine.",
+"chap": 7,
+"start": 619.73,
+"end": 627.84
+},
+{
+"text": "On the surface, they used satellite positioning to connect the British and French survey networks together, so that both teams were working from the same map, with the same coordinates.",
+"chap": 7,
+"start": 628.06,
+"end": 638.09
+},
+{
+"text": "Tiny errors add up quickly over long distances.",
+"chap": 7,
+"start": 638.84,
+"end": 641.97
+},
+{
+"text": "A mistake of just a fraction of a degree at the start could leave the tunnels many meters apart in the middle.",
+"chap": 7,
+"start": 642.45,
+"end": 648.24
+},
+{
+"text": "Then, in late 1990, the two service tunnels were getting very close.",
+"chap": 7,
+"start": 648.86,
+"end": 653.67
+},
+{
+"text": "Engineers drilled a small probe hole through the remaining rock between them.",
+"chap": 7,
+"start": 654.2,
+"end": 658.36
+},
+{
+"text": "On December 1st, 1990, the final wall was broken open.",
+"chap": 7,
+"start": 658.94,
+"end": 663.37
+},
+{
+"text": "And on either side stood two construction workers.",
+"chap": 7,
+"start": 663.91,
+"end": 666.9
+},
+{
+"text": "Graham Fagg from England.",
+"chap": 7,
+"start": 667.34,
+"end": 668.92
+},
+{
+"text": "Philippe Cozette from France.",
+"chap": 7,
+"start": 669.38,
+"end": 671.09
+},
+{
+"text": "They reached through the opening and shook hands.",
+"chap": 7,
+"start": 671.66,
+"end": 674.06
+},
+{
+"text": "They swapped flags.",
+"chap": 7,
+"start": 674.39,
+"end": 675.63
+},
+{
+"text": "And for the first time since the last Ice Age, when sea levels rose and cut Britain off from the rest of Europe, the island was connected to the continent by land.",
+"chap": 7,
+"start": 676.02,
+"end": 685.8
+},
+{
+"text": "And the accuracy?",
+"chap": 7,
+"start": 686.38,
+"end": 687.3
+},
+{
+"text": "After digging toward each other for years, from opposite sides of the sea, the two tunnels met with an error of less than half a meter.",
+"chap": 7,
+"start": 687.78,
+"end": 695.49
+},
+{
+"text": "Half a meter.",
+"chap": 7,
+"start": 695.94,
+"end": 697.14
+},
+{
+"text": "Across more than thirty kilometers of rock.",
+"chap": 7,
+"start": 697.53,
+"end": 699.96
+},
+{
+"text": "It was one of the greatest feats of precision in engineering history.",
+"chap": 7,
+"start": 700.41,
+"end": 704.01
+},
+{
+"text": "But what happened to the giant machines once their job was done?",
+"chap": 8,
+"start": 704.78,
+"end": 708.17
+},
+{
+"text": "On the French side, many of the machines were dismantled and taken back out of the tunnel.",
+"chap": 8,
+"start": 708.78,
+"end": 713.4
+},
+{
+"text": "On the British side, engineers came up with a different solution.",
+"chap": 8,
+"start": 713.89,
+"end": 717.31
+},
+{
+"text": "Rather than pulling the huge machines back out through the narrow tunnels, they steered them off course, turning them downward or sideways into the surrounding rock, and simply left them there.",
+"chap": 8,
+"start": 717.86,
+"end": 728.91
+},
+{
+"text": "Buried forever.",
+"chap": 8,
+"start": 729.34,
+"end": 730.44
+},
+{
+"text": "Deep beneath the seabed.",
+"chap": 8,
+"start": 730.82,
+"end": 732.32
+},
+{
+"text": "Silent steel monuments that thousands of trains still pass right next to every day.",
+"chap": 8,
+"start": 732.81,
+"end": 738.56
+},
+{
+"text": "And what about all the rock they dug out?",
+"chap": 8,
+"start": 738.92,
+"end": 741.25
+},
+{
+"text": "Millions of cubic meters of crushed chalk?",
+"chap": 8,
+"start": 741.53,
+"end": 744.17
+},
+{
+"text": "On the English side, it was used to build brand-new land at the foot of the white cliffs near Dover.",
+"chap": 8,
+"start": 744.68,
+"end": 750.23
+},
+{
+"text": "That land is now a nature park called Samphire Hoe.",
+"chap": 8,
+"start": 750.69,
+"end": 754.22
+},
+{
+"text": "By 1991, the rail tunnels had broken through as well.",
+"chap": 9,
+"start": 754.91,
+"end": 758.83
+},
+{
+"text": "But digging the holes was only half the job.",
+"chap": 9,
+"start": 759.25,
+"end": 761.69
+},
+{
+"text": "Now they had to turn them into the safest railway tunnel in the world.",
+"chap": 9,
+"start": 762.13,
+"end": 765.98
+},
+{
+"text": "Over the next few years, crews installed rail tracks, signaling systems, power lines, drainage pumps, and huge cooling systems.",
+"chap": 9,
+"start": 766.53,
+"end": 775.32
+},
+{
+"text": "Because here's something most people don't realize.",
+"chap": 9,
+"start": 775.79,
+"end": 778.17
+},
+{
+"text": "When trains run constantly through a long tunnel, they generate an enormous amount of heat.",
+"chap": 9,
+"start": 778.52,
+"end": 783.84
+},
+{
+"text": "Without cooling, the temperature inside would rise to dangerous levels.",
+"chap": 9,
+"start": 784.25,
+"end": 788.34
+},
+{
+"text": "So chilled water pipes run along the length of the tunnels, carrying the heat away.",
+"chap": 9,
+"start": 788.7,
+"end": 793.41
+},
+{
+"text": "There was another problem: air.",
+"chap": 9,
+"start": 794.06,
+"end": 795.61
+},
+{
+"text": "A fast train racing through a tight tunnel acts like a piston in a syringe.",
+"chap": 9,
+"start": 796.06,
+"end": 800.96
+},
+{
+"text": "It pushes a huge wall of air ahead of it, creating pressure that slows the train and shakes passengers' ears.",
+"chap": 9,
+"start": 801.4,
+"end": 808.17
+},
+{
+"text": "To solve this, engineers built special ducts connecting the two rail tunnels, letting the air escape from one tunnel into the other as trains pass.",
+"chap": 9,
+"start": 808.6,
+"end": 817.33
+},
+{
+"text": "And then there is safety.",
+"chap": 9,
+"start": 817.72,
+"end": 819.33
+},
+{
+"text": "The service tunnel in the middle is kept at a slightly higher air pressure than the rail tunnels.",
+"chap": 9,
+"start": 819.73,
+"end": 824.45
+},
+{
+"text": "That way, if a fire ever breaks out, smoke is pushed away from the escape route instead of flowing into it.",
+"chap": 9,
+"start": 824.92,
+"end": 831.31
+},
+{
+"text": "That system has been tested in real life.",
+"chap": 9,
+"start": 831.73,
+"end": 833.92
+},
+{
+"text": "There have been several serious fires in the tunnel over the years, mostly on trucks carried by shuttle trains.",
+"chap": 9,
+"start": 834.11,
+"end": 840.33
+},
+{
+"text": "Each time, people were evacuated through the service tunnel, and the design did what it was built to do.",
+"chap": 9,
+"start": 840.78,
+"end": 846.64
+},
+{
+"text": "On May 6th, 1994, Queen Elizabeth the Second and President Fran\u00e7ois Mitterrand officially opened the Channel Tunnel.",
+"chap": 10,
+"start": 847.1,
+"end": 855.1
+},
+{
+"text": "The Queen traveled from Britain to France.",
+"chap": 10,
+"start": 855.56,
+"end": 857.67
+},
+{
+"text": "The President traveled the other way.",
+"chap": 10,
+"start": 858.14,
+"end": 859.85
+},
+{
+"text": "They met in the middle, in a ceremony at Calais, celebrating a connection that had been nearly two hundred years in the making.",
+"chap": 10,
+"start": 860.29,
+"end": 867.56
+},
+{
+"text": "The final numbers were staggering.",
+"chap": 10,
+"start": 868.01,
+"end": 869.89
+},
+{
+"text": "Total length: about fifty kilometers.",
+"chap": 10,
+"start": 870.27,
+"end": 872.73
+},
+{
+"text": "Of that, almost thirty-eight kilometers run beneath the sea, making it the longest undersea tunnel section in the world.",
+"chap": 10,
+"start": 873.13,
+"end": 880.63
+},
+{
+"text": "But the cost was staggering too.",
+"chap": 10,
+"start": 881.03,
+"end": 883.07
+},
+{
+"text": "The final price was close to double the original budget, and for years, Eurotunnel struggled under a mountain of debt.",
+"chap": 10,
+"start": 883.5,
+"end": 890.5
+},
+{
+"text": "Many of the original investors lost money.",
+"chap": 10,
+"start": 890.93,
+"end": 893.25
+},
+{
+"text": "Financially, it was a painful story.",
+"chap": 10,
+"start": 893.61,
+"end": 895.98
+},
+{
+"text": "But engineering history doesn't judge a project by its first balance sheet.",
+"chap": 10,
+"start": 896.34,
+"end": 900.27
+},
+{
+"text": "Today, the Channel Tunnel carries millions of passengers, millions of cars, and huge amounts of freight every single year.",
+"chap": 10,
+"start": 900.65,
+"end": 908.64
+},
+{
+"text": "Eurostar trains connect London with Paris, Brussels, and beyond.",
+"chap": 10,
+"start": 909.05,
+"end": 913.35
+},
+{
+"text": "Shuttle trains carry cars and trucks across in around thirty-five minutes.",
+"chap": 10,
+"start": 913.75,
+"end": 917.91
+},
+{
+"text": "In 1996, the American Society of Civil Engineers named the Channel Tunnel one of the Seven Wonders of the Modern World.",
+"chap": 10,
+"start": 918.34,
+"end": 926.44
+},
+{
+"text": "So let's go back to that moment.",
+"chap": 11,
+"start": 926.84,
+"end": 928.36
+},
+{
+"text": "December 1st, 1990.",
+"chap": 11,
+"start": 928.69,
+"end": 930.82
+},
+{
+"text": "Forty meters below the sea.",
+"chap": 11,
+"start": 931.13,
+"end": 932.89
+},
+{
+"text": "Two men reaching through a hole in the chalk to shake hands.",
+"chap": 11,
+"start": 933.31,
+"end": 936.67
+},
+{
+"text": "For two hundred years, the tunnel had been stopped by war, by fear, by politics, and by money.",
+"chap": 11,
+"start": 937.08,
+"end": 943.88
+},
+{
+"text": "It had been started and abandoned so many times that people stopped believing it would ever happen.",
+"chap": 11,
+"start": 944.08,
+"end": 949.79
+},
+{
+"text": "What finally made it possible wasn't just a bigger machine or a smarter design.",
+"chap": 11,
+"start": 950.06,
+"end": 954.6
+},
+{
+"text": "It was the decision to keep going when the water came in, when the money ran out, and when the whole world was waiting for it to fail.",
+"chap": 11,
+"start": 955.1,
+"end": 962.47
+},
+{
+"text": "That's the thing about impossible projects.",
+"chap": 11,
+"start": 963.05,
+"end": 965.17
+},
+{
+"text": "They are only impossible...",
+"chap": 11,
+"start": 965.55,
+"end": 967.11
+},
+{
+"text": "until someone finishes them.",
+"chap": 11,
+"start": 967.59,
+"end": 969.12
+},
+{
+"text": "Next time, we're heading to the other side of the world, to a place where engineers didn't just dig beneath the sea.",
+"chap": 11,
+"start": 969.83,
+"end": 976.14
+},
+{
+"text": "They built an entire airport on top of it.",
+"chap": 11,
+"start": 976.45,
+"end": 979.11
+},
+{
+"text": "And it has been slowly sinking ever since.",
+"chap": 11,
+"start": 979.55,
+"end": 982.05
+},
+{
+"text": "If you want to see how they're fighting to keep it above water, subscribe, and I'll see you in the next one.",
+"chap": 11,
+"start": 982.51,
+"end": 987.58
+}
+]

@@ -1,14 +1,16 @@
 """Edit decision list, timed to the voice-over sentences (sents.json)."""
 import json, os, glob
-from mg import *
+from mg2 import *
 
-S = json.load(open(A('sents.json')))
+S = json.load(open(A('sents_all.json')))
 def B(i):
     """Cut point just before sentence i (middle of the pause)."""
     if i <= 0: return 0.0
-    if i >= len(S): return END
+    if i >= len(S): return VO_END + 0.9
     return round((S[i - 1]['end'] + S[i]['start']) / 2, 3)
-END = 640.0
+VO_END = S[-1]['end']
+END = round(VO_END + 0.9 + 12.0, 2)
+def Lt(i, a): return S[i]['start'] - a
 
 def f(asset):
     m = [p for p in glob.glob(A('assets', asset + '.*')) if not p.endswith(('.part', '.skip'))]
@@ -204,9 +206,92 @@ def build():
     add(M(B(144), B(145), mg_approach))
     add(V(B(145), B(148), 'karawanken', 8, grade='dark', kb=dict(z0=1.0, z1=1.2)))
     add(M(B(148), B(149), mg_laser))
-    x = split(B(149), END, 2)
+    x = split(B(149), B(150), 2)
     add(V(x[0], x[1], 'gnss', 2, grade='none'))
-    s = M(x[1], END, mg_gps); s.fade_out = 1.8; add(s)
+    add(M(x[1], B(150), mg_gps))
+    add(V(B(150), B(151), 'shuttleE', 50, grade='dark', kb=dict(z0=1.0, z1=1.1)))
+    add(M(B(151), B(152), mg_error))
+    add(Ph(B(152), B(153), 'service_mid', grade='dark', kb=dict(z0=1.0, z1=1.18, x0=0.5, x1=0.55)))
+    add(M(B(153), B(154), mg_probe))
+    add(M(B(154), B(155), mg_breakthrough))
+    add(M(B(155), B(158), mg_names(Lt(157, B(155)))))
+    add(Ph(B(158), B(160), 'service_mid', grade='doc', kb=dict(z0=1.35, z1=1.12, x0=0.82, x1=0.6, y0=0.35, y1=0.4),
+           overlays=[loc_tag('THE MEETING POINT', 'UK–FRANCE BORDER · UNDER THE SEA', 0.3)]))
+    add(M(B(160), B(161), mg_iceage))
+    add(M(B(161), B(163), mg_accuracy))
+    add(Ph(B(163), B(165), 'modis2', grade='doc', kb=dict(z0=1.25, z1=1.0),
+           overlays=[callout('0.5 M', 'ACROSS MORE THAN 30 KM OF ROCK', 0.2, 'left', ORANGE)]))
+    add(Ph(B(165), B(166), 'tgv_portal', grade='warm', kb=dict(z0=1.0, z1=1.1)))
+    # ---------------- CH8 buried giants ----------------
+    add(Ph(B(166), B(167), 'tbm_exhibit', grade='doc', kb=dict(z0=1.0, z1=1.12), overlays=[chapter_card(8, 'BURIED GIANTS', 0.1, 3.0)], trans='fade'))
+    add(V(B(167), B(168), 'tbm_saigon', 44, grade='doc', overlays=[loc_tag('FRENCH SIDE', 'MACHINES DISMANTLED & REMOVED', 0.4)]))
+    add(V(B(168), B(169), 'tbm_wheel', 2, grade='doc'))
+    add(M(B(169), B(170), mg_buried))
+    add(Ph(B(170), B(172), 'tbm_exhibit', grade='dark', kb=dict(z0=1.3, z1=1.15, x0=0.62, x1=0.6), overlays=[caption('BURIED FOREVER', 0.2, 44)]))
+    add(V(B(172), B(173), 'shuttleB', 4, grade='dark', kb=dict(z0=1.0, z1=1.12)))
+    add(Ph(B(173), B(175), 'cliffs9', grade='doc', kb=dict(z0=1.3, z1=1.1, x0=0.4, x1=0.5),
+           overlays=[callout('MILLIONS', 'OF CUBIC METRES OF CHALK', 2.4, 'left', ORANGE)]))
+    add(M(B(175), B(176), mg_samphire))
+    x = split(B(176), B(177), 2)
+    add(Ph(x[0], x[1], 'samphire', grade='warm', kb=dict(z0=1.0, z1=1.1), overlays=[loc_tag('SAMPHIRE HOE', 'NATURE PARK · DOVER', 0.2)]))
+    add(Ph(x[1], x[2], 'samphire2', grade='warm', kb=dict(z0=1.1, z1=1.0)))
+    # ---------------- CH9 making it safe ----------------
+    add(V(B(177), B(179), 'shuttleD', 30, grade='doc', overlays=[chapter_card(9, 'MAKING IT SAFE', 0.1, 3.6)], trans='fade'))
+    add(Ph(B(179), B(180), 'portal_coq', grade='doc', kb=dict(z0=1.12, z1=1.0)))
+    add(V(B(180), B(181), 'shuttleE', 15, grade='doc', kb=dict(z0=1.0, z1=1.1), overlays=[list_overlay(
+        [('RAIL TRACKS', 0.6), ('SIGNALLING', 1.8), ('POWER LINES', 3.0), ('DRAINAGE PUMPS', 4.4), ('COOLING SYSTEMS', 5.8)])]))
+    add(V(B(181), B(182), 'es_comfort', 30, grade='doc'))
+    add(M(B(182), B(185), mg_heat(Lt(184, B(182)))))
+    add(V(B(185), B(186), 'es_speed1', 8, grade='doc'))
+    add(M(B(186), B(187), mg_piston(99)))
+    add(V(B(187), B(188), 'es_comfort', 14, grade='doc'))
+    add(M(B(188), B(189), mg_piston(0.3)))
+    add(V(B(189), B(190), 'shuttleC', 4, grade='doc'))
+    add(M(B(190), B(192), mg_pressure(Lt(191, B(190)))))
+    x = split(B(192), B(194), 2)
+    add(V(x[0], x[1], 'shuttleC', 18, grade='dark'))
+    add(V(x[1], x[2], 'shuttleD', 12, grade='dark'))
+    add(Ph(B(194), B(195), 'service_mid', grade='cold', kb=dict(z0=1.12, z1=1.25, x0=0.5, x1=0.45),
+           overlays=[loc_tag('SERVICE TUNNEL', 'THE ESCAPE ROUTE', 0.4)]))
+    # ---------------- CH10 open at last ----------------
+    add(Ph(B(195), B(196), 'portal_coq', grade='warm', kb=dict(z0=1.0, z1=1.12, x0=0.6, x1=0.5),
+           overlays=[chapter_card(10, 'OPEN AT LAST', 0.1, 3.4)], trans='fade'))
+    add(M(B(196), B(199), mg_opening_map(Lt(197, B(196)), Lt(198, B(196)))))
+    add(V(B(199), B(200), 'es_speed2', 20, grade='warm'))
+    add(M(B(200), B(202), mg_numbers(Lt(201, B(200)))))
+    add(M(B(202), B(204), mg_cost))
+    x = split(B(204), B(206), 2)
+    add(Ph(x[0], x[1], 'terminal_hill', grade='cold', kb=dict(z0=1.1, z1=1.0)))
+    add(Ph(x[1], x[2], 'contractor_train', grade='cold', kb=dict(z0=1.0, z1=1.1)))
+    add(V(B(206), B(207), 'es_speed2', 12, grade='warm'))
+    x = split(B(207), B(208), 2)
+    add(V(x[0], x[1], 'shuttleA', 2, grade='warm', kb=dict(z0=1.55, z1=1.6, x0=0.5, x1=0.5, y0=0.0, y1=0.0), overlays=[callout('MILLIONS', 'OF PASSENGERS, CARS & TRUCKS EVERY YEAR', 0.3, 'left', ORANGE)]))
+    add(Ph(x[1], x[2], 'terminal_hill', grade='warm', kb=dict(z0=1.0, z1=1.1)))
+    add(V(B(208), B(209), 'es_comfort', 2, grade='warm', overlays=[loc_tag('EUROSTAR', 'LONDON · PARIS · BRUSSELS', 0.3)]))
+    add(Ph(B(209), B(210), 'shuttle_photo', grade='warm', kb=dict(z0=1.12, z1=1.0), overlays=[callout('35 MIN', 'BY SHUTTLE, ENGLAND TO FRANCE', 0.3, 'left', ORANGE)]))
+    add(Ph(B(210), B(211), 'tgv_portal', grade='warm', kb=dict(z0=1.15, z1=1.0), overlays=[big_statement(
+        [('1996 · AMERICAN SOCIETY OF CIVIL ENGINEERS', 0.0, 28, ORANGE), ('ONE OF THE SEVEN WONDERS', 1.2, 110, WHITE), ('OF THE MODERN WORLD', 1.8, 110, WHITE)], 2.6)]))
+    # ---------------- CH11 outro ----------------
+    add(M(B(211), B(214), mg_date, trans='fade'))
+    add(M(B(214), B(215), mg_light))
+    w = [B(215), 940.0, 940.95, 941.9, 943.35, B(216)]
+    add(Ph(w[0], w[1], 'site1991', grade='archive', kb=dict(z0=1.0, z1=1.05)))
+    add(Ph(w[1], w[2], 'trafalgar', grade='archive', kb=dict(z0=1.1, z1=1.15), overlays=[word_caption('WAR')]))
+    add(Ph(w[2], w[3], 'dover_castle', grade='archive', kb=dict(z0=1.1, z1=1.15), overlays=[word_caption('FEAR')]))
+    add(Ph(w[3], w[4], 'thatcher', mode='fit', grade='archive', kb=dict(z0=1.0, z1=1.04), overlays=[word_caption('POLITICS')]))
+    add(Ph(w[4], w[5], 'exhibit1989', grade='archive', kb=dict(z0=1.1, z1=1.15), overlays=[word_caption('MONEY', color=RED)]))
+    add(Ph(B(216), B(217), 'dover1882b', mode='fit', grade='archive', kb=dict(z0=1.0, z1=1.06)))
+    add(Ph(B(217), B(218), 'tbm_exhibit', grade='doc', kb=dict(z0=1.12, z1=1.0)))
+    w = [B(218), 957.1, 958.5, 960.45, B(219)]
+    add(V(w[0], w[1], 'storm', 14, grade='cold'))
+    add(V(w[1], w[2], 'tbm_camp', 9, grade='dark'))
+    add(Ph(w[2], w[3], 'contractor_train', grade='cold', kb=dict(z0=1.0, z1=1.08)))
+    add(Ph(w[3], w[4], 'modis', grade='doc', kb=dict(z0=1.0, z1=1.1)))
+    add(Ph(B(219), B(220), 'cliffs_ferry', grade='warm', kb=dict(z0=1.0, z1=1.06)))
+    add(M(B(220), B(222), mg_quote))
+    add(M(B(222), B(225), mg_teaser(Lt(223, B(222)), Lt(224, B(222)))))
+    add(V(B(225), VO_END + 0.9, 'es_speed1', 3, grade='warm', overlays=[big_statement([('SUBSCRIBE', 0.0, 150, WHITE), ('FOR MORE IMPOSSIBLE PROJECTS', 0.6, 30, ORANGE)], 0.3, 0.4)]))
+    add(M(VO_END + 0.9, END, mg_endscreen, trans='fade'))
     return sh
 
 SHOTS = build()
