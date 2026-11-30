@@ -131,7 +131,7 @@ def build():
     add(Ph(B(65), B(68), 'exhibit1989', grade='doc', kb=dict(z0=1.0, z1=1.12), overlays=[archive_tag('FOLKESTONE · 1989')]))
     add(V(B(68), B(69), 'es_speed2', 4, grade='doc'))
     # ---------------- CH3 no public money ----------------
-    add(M(B(69), B(73), mg_treaty, trans='fade'))
+    add(M(B(69), B(73), mg_treaty, trans='fade', overlays=[chapter_card(3, 'NO PUBLIC MONEY', 0.1, 2.6)]))
     add(M(B(73), B(74), mg_penny))
     x = split(B(74), B(76), 3)
     add(Ph(x[0], x[1], 'terminal_hill', grade='doc', kb=dict(z0=1.0, z1=1.1, x0=0.3, x1=0.6),
